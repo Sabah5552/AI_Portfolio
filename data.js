@@ -74,16 +74,27 @@ const PROJECTS = [
 ];
 
 const EXPERIENCE = [
-  { when: "2026 — now", title: "Mathematics Instructor & Front-End Associate", org: "Mentors, Dhaka",
+  { when: "2026 — now", title: "Mathematics Instructor & Front-End Associate", org: "Mentors · Dhaka, Bangladesh",
     text: "Teaching ~100 students; building attendance and exam features for the Mentors learning app." },
-  { when: "2025 — 2026", title: "AI Research Intern", org: "Taylor's University, Kuala Lumpur",
+  { when: "2025 — 2026", title: "AI Research Intern", org: "Taylor's University · Kuala Lumpur, Malaysia",
     text: "Researched agentic AI under Prof. Dr. Noor Zaman Jhanjhi and shipped it as a deployed Telegram assistant." },
-  { when: "2025", title: "Social Media Data Analyst Intern", org: "Reform Digital, Kuala Lumpur",
+  { when: "2025", title: "Social Media Data Analyst Intern", org: "Reform Digital · Kuala Lumpur, Malaysia",
     text: "Analysed engagement data to find what drives reach, and turned it into content recommendations." },
-  { when: "2023 — 2026", title: "BSc (Hons) Computer Science, AI", org: "Taylor's University × UWE Bristol",
-    text: "Dual award. Minor in Creative Media Design. Dean's List (3 semesters), Excellence Scholarship." },
-  { when: "2020 — 2022", title: "Computer Science and Technology", org: "Beijing Institute of Technology",
-    text: "Two years in Beijing before transferring; partial scholarship. IB Diploma (37/45) before that." },
+];
+
+const EDUCATION = [
+  { when: "2023 — 2026", title: "BSc (Hons) Computer Science, specialising in AI", org: "Taylor's University × UWE Bristol · Malaysia & UK",
+    text: "Dual award. Minor in Creative Media Design. Thesis on multimodal lie detection. Dean's List (3 semesters), Excellence Scholarship." },
+  { when: "2020 — 2022", title: "Computer Science and Technology", org: "Beijing Institute of Technology · Beijing, China",
+    text: "Two years of CS in Beijing, then transferred 32 credits to Taylor's. Partial scholarship." },
+  { when: "2017 — 2020", title: "International Baccalaureate (IB) Diploma", org: "Beijing No. 55 High School · Beijing, China",
+    text: "Completed the IB Diploma with 37/45." },
+];
+
+const JOURNEY = [
+  { city: "Dhaka", country: "Bangladesh", years: "Home", coords: "23.81° N, 90.41° E" },
+  { city: "Beijing", country: "China", years: "2017 — 2022", coords: "39.90° N, 116.40° E" },
+  { city: "Kuala Lumpur", country: "Malaysia", years: "2023 — 2026", coords: "3.14° N, 101.69° E" },
 ];
 
 const SKILLS = [
