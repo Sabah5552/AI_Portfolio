@@ -74,8 +74,6 @@ const PROJECTS = [
 ];
 
 const EXPERIENCE = [
-  { when: "2026 — now", title: "Mathematics Instructor & Front-End Associate", org: "Mentors · Dhaka, Bangladesh",
-    text: "Teaching ~100 students; building attendance and exam features for the Mentors learning app." },
   { when: "2025 — 2026", title: "AI Research Intern", org: "Taylor's University · Kuala Lumpur, Malaysia",
     text: "Researched agentic AI under Prof. Dr. Noor Zaman Jhanjhi and shipped it as a deployed Telegram assistant." },
   { when: "2025", title: "Social Media Data Analyst Intern", org: "Reform Digital · Kuala Lumpur, Malaysia",
