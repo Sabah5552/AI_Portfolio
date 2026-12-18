@@ -2,7 +2,7 @@
 
 My personal portfolio: AI and data science projects, experience and contact.
 
-**🔗 Live site:** _coming soon (deployed on Vercel)_
+**🔗 Live site:** [sabahkarim.vercel.app](https://sabahkarim.vercel.app)
 
 ## Edit the content
 
