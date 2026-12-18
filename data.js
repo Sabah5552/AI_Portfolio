@@ -4,7 +4,7 @@
 // ─────────────────────────────────────────────────────────────
 
 const PROFILE = {
-  name: "Sabah",
+  name: "Sabah Azrin",
   surname: "Karim",
   role: "AI & Data Science · UI/UX",
   location: "Dhaka · open to relocate",

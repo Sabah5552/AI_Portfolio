@@ -1,4 +1,4 @@
-# Sabah Karim · Portfolio
+# Sabah Azrin Karim · Portfolio
 
 My personal portfolio: AI and data science projects, experience and contact.
 
