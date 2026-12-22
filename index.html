@@ -179,6 +179,13 @@
   .exp .org { color: var(--muted); font-size: 15px; }
   .exp p { color: #CFC6CB; margin: 0; }
 
+  /* design strip */
+  .design-strip { margin-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 28px;
+    padding: 28px; border: 1px solid var(--line); background: var(--bg2); }
+  .design-strip h4 { font-weight: 500; font-size: 22px; margin: 10px 0 8px; }
+  .design-strip p { margin: 0; color: #CFC6CB; font-size: 15px; line-height: 1.6; max-width: 640px; }
+  .design-strip .btn { flex: none; }
+  @media (max-width: 760px) { .design-strip { flex-direction: column; align-items: flex-start; } }
   /* skills */
   .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid var(--line); }
   .skills > div { padding: 26px 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -374,6 +381,14 @@
   <div class="wrap">
     <div class="sec-head reveal"><div><div class="mono">§ 05 — Toolkit</div><h3>What I <span class="it pink">use</span>.</h3></div></div>
     <div class="skills reveal" id="skillGrid"></div>
+    <div class="design-strip reveal">
+      <div>
+        <div class="mono pink">The design side</div>
+        <h4>Minor in Creative Media <span class="it pink">Design</span></h4>
+        <p>Poster design, typography, illustration and digital imaging from my design coursework, plus Instagram posts for Reform Digital and a page of Taylor's website. It's why I care about how people use what I build.</p>
+      </div>
+      <a class="btn" href="https://sabahkarim123.blogspot.com" target="_blank" rel="noopener">See my design work ↗</a>
+    </div>
   </div>
 </section>
 

@@ -118,7 +118,7 @@ const HONOURS = [
   { title: "Excellence Scholarship", note: "Taylor's University" },
   { title: "SHINE Gold Award", note: "Taylor's University" },
   { title: "Partial Scholarship", note: "Beijing Institute of Technology" },
-  { title: "IBM Machine Learning", note: "Professional Certificate · Coursera" },
+  { title: "IBM Machine Learning", note: "Specialization, 6 courses · Coursera · Dec 2026" },
   { title: "Google AI Essentials", note: "Coursera" },
   { title: "Data Science Math Skills", note: "Duke University · Coursera" },
 ];
